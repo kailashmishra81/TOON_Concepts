@@ -1,0 +1,135 @@
+{
+  "applicationProgrammingInterfaceTechnicalFramework": {
+    "requestDateTime": "2023-10-05T11:19:04.277Z",
+    "requestIdentifier": "Z2t5Y3JvdHBhYmF0Y2guY21zcm8uc3R1Yg=="
+  },
+  "knowYourCustomerWorkflow": {
+    "countryOfOrigination": "RO",
+    "purposeType": "BPROTYPE"
+  },
+  "involvedPartyIdentifier": {
+    "type": "UUID",
+    "value": "P2_RO_SME_VSC"
+  },
+  "involvedPartyType": {
+    "type": "DREG"
+  },
+  "customerDueDiligence": {
+    "approvalDate": {
+      "assessmentApprovalDate": "2019-01-01"
+    },
+    "assessmentResultType": "LO"
+  },
+  "reviewData": [
+    {
+      "involvedPartyIdentifier": {
+        "type": "DREG",
+        "value": "P2_RO_SME_VSC"
+      },
+      "customerDueDeligenceInformation": {
+        "relationshipManagerCorporateKey": {
+          "type": "ING_CORP_KEY",
+          "value": "XX12ER",
+          "CustExistsFlag": "true"
+        },
+        "periodicOrder": {
+          "countriesOfDestination": [
+            "NL",
+            "BE"
+          ]
+        },
+        "customerDueDiligenceQuestionnaire": [
+          {
+            "identifier": "AABGreaterThanLimitForHVI",
+            "answer": {
+              "value": "Y"
+            }
+          },
+          {
+            "identifier": "involvedPartyDeclaresToBeUSperson",
+            "answer": {
+              "value": "Y"
+            }
+          },
+          {
+            "identifier": "SoleTaxResidence",
+            "answer": {
+              "value": "Y"
+            }
+          },
+          {
+            "identifier": "FinancialAccount",
+            "answer": {
+              "value": "Y"
+            }
+          },
+          {
+            "identifier": "AggregatedAccountBalance1MilUSD",
+            "answer": {
+              "value": "N"
+            }
+          },
+          {
+            "standingInstructionCountries": [
+              {
+                "countryNameCode": "LU"
+              }
+            ]
+          },
+          {
+            "identifier": "isCustomerHighNetWorthIndividual",
+            "answer": {
+              "value": "N"
+            }
+          },
+          {
+            "identifier": "OccupationList",
+            "answer": {
+              "value": "EMPL¶OTHERS¶111160¶Y"
+            }
+          },
+          {
+            "standingInstructionCountries": [
+              {
+                "countryNameCode": "LU"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "involvedPartyIdentifier": {
+        "type": "UUID",
+        "value": "P2_RO_PI_NIGA_NONUS"
+      },
+      "customerDueDeligenceInformation": {
+        "relationshipManagerCorporateKey": null,
+        "periodicOrder": null,
+        "involvedPartyInvolvedPartyRelationship": null,
+        "organisation": null,
+        "involvedParty": null,
+        "individual": null,
+        "inflowAmount": null,
+        "customerDueDiligenceQuestionnaire": [
+          {
+            "identifier": "ControllingPerson",
+            "answer": {
+              "value": "Y"
+            }
+          },
+          {
+            "identifier": "IsUSControllingorSubstantialUSPerson",
+            "answer": {
+              "value": "Y"
+            }
+          }
+
+
+        ],
+        "officeDueDiligenceQuestionnaire": null
+      }
+    }
+  ]
+}
+
